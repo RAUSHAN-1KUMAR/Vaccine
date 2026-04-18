@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+}
+
+a {
+  color: #1456d9;
+  text-decoration: none;
+}
+
+input,
+select,
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cfd5e2;
+  font: inherit;
+}
+
+button {
+  border: none;
+  background: #1456d9;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9aa7c5;
+  cursor: not-allowed;
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.topbar nav {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+}
+
+.narrow {
+  max-width: 420px;
+  margin: 32px auto;
+}
+
+.grid {
+  display: grid;
+  gap: 10px;
+}
+
+.grid-2 {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.list {
+  margin-top: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.list-item {
+  border: 1px solid #d7def0;
+  border-radius: 10px;
+  padding: 10px;
+  background: #fbfcff;
+}
+
+.list-item.active {
+  border-color: #1456d9;
+}
+
+.error {
+  color: #b91c1c;
+  margin: 8px 0;
+}
+
+.success {
+  color: #0d7c36;
+  margin: 8px 0;
+}
